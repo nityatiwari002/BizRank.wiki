@@ -6,11 +6,11 @@
 ## Database Schema
 ### * Brand
 * **Personal info**
-* > State (required)
+> > * State (required)
 > > * City (required)
 > > * Pincode  (required)
 
-> * **Brand Info**
+* **Brand Info**
 
 > > * Logo (required)
 > > * Name (required, unique)
