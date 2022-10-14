@@ -2,4 +2,4 @@
 ## Database Schema
 ### * Brand
 * > Personal info
-** > new
+> > * State (required)
