@@ -1,5 +1,5 @@
 # LLD
 ## Database Schema
 ### * Brand
-* > Personal info
+> * Personal info
 > > * State (required)
