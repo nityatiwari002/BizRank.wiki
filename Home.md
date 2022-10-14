@@ -40,6 +40,6 @@
 ## Tech Stack
 Monolithic Architecture for rapid development.
 A monolithic architecture helps us achieve Easier and Faster Development and we have organised our project using the following technologies:
-> o **Frontend** - Reactjs and Material UI
-> o **Backend** - Nodejs
-> o **Database** - NoSQL database (MongoDB)
+> * **Frontend** - Reactjs and Material UI
+> * **Backend** - Nodejs
+> * **Database** - NoSQL database (MongoDB)
