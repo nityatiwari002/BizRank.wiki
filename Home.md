@@ -1,12 +1,12 @@
 # LLD
 
-> * We are using a monolithic architecture as it is good for 
+* We are using a monolithic architecture as it is good for 
 
 
 ## Database Schema
 ### * Brand
-> * **Personal info**
-> > * State (required)
+* **Personal info**
+* > State (required)
 > > * City (required)
 > > * Pincode  (required)
 
