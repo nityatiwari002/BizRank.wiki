@@ -1,2 +1,4 @@
-Welcome to the BizRank wiki!
-Hello
+# LLD
+## Database Schema
+### * Brand
+* > Personal info
